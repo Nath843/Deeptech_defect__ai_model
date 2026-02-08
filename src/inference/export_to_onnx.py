@@ -41,5 +41,5 @@ torch.onnx.export(
 
 import os
 size_mb = os.path.getsize("SSAR_Final_Model.onnx") / (1024 * 1024)
-print(f"✅ SUCCESS! 'SSAR_Final_Model.onnx' created.")
-print(f"📦 Final Model Size: {size_mb:.2f} MB")
+print(f" SUCCESS! 'SSAR_Final_Model.onnx' created.")
+print(f" Final Model Size: {size_mb:.2f} MB")
