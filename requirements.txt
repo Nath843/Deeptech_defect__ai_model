@@ -1,0 +1,12 @@
+# Core Machine Learning  
+tensorflow==2.15.1  
+numpy  
+scikit-learn  
+  
+# Image Processing  
+opencv-python  
+Pillow  
+  
+# Visualization & Evaluation  
+matplotlib==3.7.0  
+seaborn==0.12.0  
